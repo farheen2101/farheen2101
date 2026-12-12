@@ -49,14 +49,22 @@
 
 ![AI](https://img.shields.io/badge/Artificial_Intelligence-0F172A?style=for-the-badge&logo=openai&logoColor=14B8A6)
 ![ML](https://img.shields.io/badge/Machine_Learning-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=14B8A6)
-![NLP](https://img.shields.io/badge/NLP-0F172A?style=for-the-badge&logoColor=14B8A6)
+![Data](https://img.shields.io/badge/Data_Analysis-0F172A?style=for-the-badge&logo=pandas&logoColor=14B8A6)
+![SE](https://img.shields.io/badge/Software_Engineering-0F172A?style=for-the-badge&logo=githubactions&logoColor=14B8A6)
 
 ---
 
 ## 🚀 FEATURED PROJECTS
 
+A selection of projects I have built and contributed to.
+
 | 01. Engram | 02. Spam Shield |
 |---|---|
+| AI laptop support agent. I built the frontend with Next.js and Tailwind, working from the Figma designs.<br>[🔗 Repo](YOUR_ENGRAM_LINK)<br>**Tech:** Next.js, Tailwind CSS | Multilingual spam detector with a Streamlit interface.<br>[🔗 Repo](YOUR_SPAM_SHIELD_LINK)<br>**Tech:** Python, Streamlit, Machine Learning |
+| 03. [Project name] | 04. [Project name] |
+| [One-line description]<br>[🔗 Repo](YOUR_PROJECT_3_LINK)<br>**Tech:** [technologies] | [One-line description]<br>[🔗 Repo](YOUR_PROJECT_4_LINK)<br>**Tech:** [technologies] |
+
+---|---|
 | AI laptop support agent. I built the frontend with Next.js and Tailwind, working from the Figma designs.<br>[🔗 Repo](YOUR_ENGRAM_LINK)<br>**Tech:** Next.js, Tailwind CSS | Multilingual spam detector with a Streamlit interface.<br>[🔗 Repo](YOUR_SPAM_SHIELD_LINK)<br>**Tech:** Python, Streamlit, Machine Learning |
 
 ---
@@ -64,7 +72,7 @@
 ## 📊 GITHUB ANALYTICS
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=farheen2101&show_icons=true&hide_border=true&bg_color=0F172A&title_color=14B8A6&icon_color=2DD4BF&text_color=CBD5E1&include_all_commits=true" alt="Stats"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=farheen2101&show_icons=true&hide_border=true&bg_color=0F172A&title_color=14B8A6&icon_color=2DD4BF&text_color=CBD5E1&include_all_commits=true&count_private=true" alt="Stats"/>
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=farheen2101&layout=compact&hide_border=true&bg_color=0F172A&title_color=14B8A6&text_color=CBD5E1" alt="Top languages"/>
 </p>
 
@@ -99,6 +107,19 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0F766E?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/farheen2101)
 [![Email](https://img.shields.io/badge/Email-Contact-14B8A6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+
+---
+
+## ✨ A LITTLE INSPIRATION
+
+<p align="center">
+  <i>"The most dangerous phrase in the language is, 'We've always done it this way.'"</i><br>
+  — Grace Hopper
+</p>
+
+<p align="center">
+  🌱 Curious today. Better tomorrow. 🌱
+</p>
 
 ---
 
